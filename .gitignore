@@ -1,0 +1,18 @@
+# Blender backup files
+*.blend1
+*.blend2
+
+# Raw .zip / .blend.zip source texture archives (hosted in GitHub Release v1.0-assets due to >100 MB sizes)
+# Keep the lightweight base solara_terrain_kit.zip in Git
+*.zip
+!solara_terrain_kit.zip
+
+# Python / build scratch outputs
+__pycache__/
+*.py[cod]
+scripts/_build_previews/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
